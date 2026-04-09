@@ -1,0 +1,19 @@
+{
+  "name": "temp_node",
+  "version": "1.0.0",
+  "description": "node demo",
+  "license": "ISC",
+  "author": "jociel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
